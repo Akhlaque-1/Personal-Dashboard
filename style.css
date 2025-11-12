@@ -1,0 +1,147 @@
+/* ===================== Global ===================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: all 0.5s ease;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+}
+
+/* ===================== Header ===================== */
+header {
+    text-align: center;
+    background: linear-gradient(90deg, #ff8a00, #e52e71);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.6s ease;
+}
+
+/* ===================== Section ===================== */
+section {
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    background: rgba(255, 255, 255, 0.9);
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===================== Inputs & Buttons ===================== */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 2px solid #ff8a00;
+    outline: none;
+    transition: border 0.3s;
+}
+input:focus, textarea:focus { border: 2px solid #e52e71; }
+textarea { resize: none; }
+
+button {
+    margin-top: 5px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ===================== Lists ===================== */
+ul { list-style-type: none; padding: 0; }
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #f7971e, #ffd200);
+    color: #333;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    transition: transform 0.2s, all 0.3s;
+}
+
+/* Pop-in animation for new items */
+@keyframes popIn {
+    0% { transform: scale(0.6); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+.popIn { animation: popIn 0.3s ease; }
+
+/* Fade-out animation for deleted items */
+@keyframes fadeOut {
+    0% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(0.6); height: 0; margin: 0; padding: 0; }
+}
+.fadeOut { animation: fadeOut 0.4s forwards; }
+
+/* Bounce animation when task completed */
+@keyframes bounce {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+.completed { animation: bounce 0.4s ease; }
+
+li:hover { transform: scale(1.02); }
+
+li button {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    font-size: 0.9rem;
+}
+li button:hover { transform: scale(1.1); }
+
+/* ===================== Motivation ===================== */
+#motivationSection p {
+    font-style: italic;
+    color: #e52e71;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+}
+
+/* ===================== Progress Bar ===================== */
+#taskProgress {
+    width: 100%;
+    background: #eee;
+    border-radius: 10px;
+    margin: 10px 0;
+    height: 15px;
+    overflow: hidden;
+}
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    transition: width 0.5s;
+}
+
+/* ===================== Dark Theme ===================== */
+.dark-theme {
+    background: linear-gradient(to right, #434343, #000000);
+    color: #f0f0f0;
+}
+.dark-theme header { background: linear-gradient(90deg, #ff6a00, #ee0979); }
+.dark-theme li { background: linear-gradient(to right, #667eea, #764ba2); color: #fff; }

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1 id="welcomeMessage">Welcome!</h1>
+        <p id="dateTime"></p>
+    </header>
+
+    <!-- Tasks Section -->
+    <section id="tasksSection">
+        <h2><i class="fas fa-tasks"></i> Tasks</h2>
+        <input type="text" id="taskInput" placeholder="Enter new task">
+        <button id="addTaskBtn">Add Task</button>
+        <div id="taskProgress">
+            <div id="progressBar"></div>
+        </div>
+        <ul id="taskList"></ul>
+    </section>
+
+    <!-- Notes Section -->
+    <section id="notesSection">
+        <h2><i class="fas fa-sticky-note"></i> Notes</h2>
+        <textarea id="noteInput" placeholder="Write a note..."></textarea>
+        <button id="addNoteBtn">Add Note</button>
+        <ul id="noteList"></ul>
+    </section>
+
+    <!-- Motivation Section -->
+    <section id="motivationSection">
+        <h2><i class="fas fa-lightbulb"></i> Motivation</h2>
+        <p id="quote"></p>
+        <button id="newQuoteBtn">New Quote</button>
+    </section>
+
+    <!-- Settings Section -->
+    <section id="settingsSection">
+        <h2><i class="fas fa-cog"></i> Settings</h2>
+        <button id="themeToggle">Toggle Dark/Light Theme</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
